@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jean Studio — Portfólio Criativo</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <meta name="description" content="Jean Visual Studio — Design gráfico, programação front-end e edição de vídeo.">
+  <meta name="keywords" content="design gráfico, logotipo, front-end, portfólio, programação, jean studio">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #000;
+      background-image: radial-gradient(circle at 1px 1px, #111 1px, transparent 0);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<body class="text-white relative">
+
+<!-- Botão flutuante -->
+<a href="#contato" class="fixed bottom-4 right-4 bg-white text-black px-4 py-2 rounded-full font-semibold shadow-lg hover:bg-gray-200 transition z-50">Contato</a>
+
+<!-- Header -->
+<header class="flex justify-between items-center px-6 py-4 border-b border-white/10">
+  <h1 class="text-xl font-bold">Jean Visual Studio</h1>
+  <nav class="space-x-6 text-sm">
+    <a href="#sobre" class="hover:text-gray-300">Sobre</a>
+    <a href="#servicos" class="hover:text-gray-300">Serviços</a>
+    <a href="#projetos" class="hover:text-gray-300">Projetos</a>
+    <a href="#contato" class="hover:text-gray-300">Contato</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section class="w-full bg-black text-white py-0 flex flex-col items-center">
+  <img src="logo.png" alt="Logo" class="w-full" />
+  <div class="text-center mt-6 px-4">
+    <h1 class="text-3xl font-bold leading-tight max-w-md mx-auto">
+      Designs que se destacam.<br/>Soluções que convertem.
+    </h1>
+    <div class="mt-8 flex justify-center">
+      <a href="#projetos" class="bg-white text-black font-semibold py-3 px-6 rounded-full transition hover:bg-gray-300">
+        Ver Portfólio
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Sobre -->
+<section id="sobre" class="max-w-3xl mx-auto px-6 py-20" data-aos="fade-up">
+  <h3 class="text-2xl font-bold mb-4">Sobre</h3>
+  <p class="text-gray-300 leading-relaxed">
+    No Jean Studio, transformo ideias em impacto visual. <br/>
+    Sou designer gráfico especializado na criação de logotipos que marcam,
+    programador front-end com foco em interfaces modernas e também trabalho com criação de identidades visuais.
+    Minha missão é entregar soluções visuais que comuniquem, conectem e convertam.
+  </p>
+</section>
+
+<!-- Serviços -->
+<section id="servicos" class="bg-gray-900 py-20 px-6" data-aos="fade-up">
+  <div class="max-w-5xl mx-auto">
+    <h3 class="text-2xl font-bold mb-8 text-center">Serviços</h3>
+    <div class="grid md:grid-cols-3 gap-6 text-center">
+      <div class="bg-gray-800 p-6 rounded-xl transform transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+        <h4 class="font-semibold text-lg mb-2">Logotipos</h4>
+        <p class="text-gray-400 text-sm">Criação de marcas com identidade forte e original.</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-xl transform transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+        <h4 class="font-semibold text-lg mb-2">Web Design</h4>
+        <p class="text-gray-400 text-sm">Layouts modernos com foco em conversão e responsividade.</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-xl transform transition-transform duration-500 hover:scale-105 hover:shadow-2xl">
+        <h4 class="font-semibold text-lg mb-2">Programador</h4>
+        <p class="text-gray-400 text-sm">Desenvolvimento de sites com performance e visual de alto nível.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projetos -->
+<section id="projetos" class="bg-white text-black py-20 px-6" data-aos="fade-up">
+  <div class="max-w-5xl mx-auto text-center">
+    <h3 class="text-2xl font-bold mb-8">Projetos</h3>
+
+    <!-- Projeto 1 -->
+    <div class="bg-gray-100 rounded-lg p-6 mb-10 text-left shadow-md hover:shadow-xl transition">
+      <h4 class="text-xl font-bold mb-4">Projeto 1 — Foto de Hambúrguer</h4>
+      <p class="font-semibold mb-1">Pedido do cliente:</p>
+      <p class="mb-4">"Queremos melhorar as fotos do nosso cardápio para deixá-las mais profissionais e atrativas."</p>
+      <p class="font-semibold mb-1">Nossa solução:</p>
+      <p class="mb-4">Aprimoramos a fotografia do hambúrguer com técnicas de iluminação e composição para destacar as cores e texturas.</p>
+      <p class="font-semibold mb-1">Imagem:</p>
+      <img src="hamburguer.png" alt="Foto do Hambúrguer" class="w-full rounded-xl mt-2">
+    </div>
+
+    <!-- Projeto 2 -->
+    <div class="bg-gray-100 rounded-lg p-6 mb-10 text-left shadow-md hover:shadow-xl transition">
+      <h4 class="text-xl font-bold mb-4">Projeto 2 — Academia FitZone</h4>
+      <p class="font-semibold mb-1">Pedido do cliente:</p>
+      <p class="mb-4">"Precisamos de um site para academia que seja forte, escuro, focado em treinos pesados."</p>
+      <p class="font-semibold mb-1">Nossa solução:</p>
+      <p class="mb-4">Criamos um site escuro, moderno e com foco em conversão, reforçando a identidade forte da FitZone.</p>
+      <p class="font-semibold mb-1">Imagem:</p>
+      <img src="academia.png" alt="Site da Academia" class="w-full rounded-xl mt-2">
+    </div>
+
+    <!-- Projeto 3 -->
+    <div class="bg-gray-100 rounded-lg p-6 text-left shadow-md hover:shadow-xl transition">
+      <h4 class="text-xl font-bold mb-4">Projeto 3 — Logo Café Lumine</h4>
+      <p class="font-semibold mb-1">Pedido do cliente:</p>
+      <p class="mb-4">"Queremos uma logo para o nosso café moderno, algo minimalista mas aconchegante."</p>
+      <p class="font-semibold mb-1">Nossa solução:</p>
+      <p class="mb-4">Desenvolvemos uma identidade visual elegante, com tipografia suave e ícone inspirado no aroma do café.</p>
+      <p class="font-semibold mb-1">Imagem:</p>
+      <img src="cafe.png" alt="Logo Café Lumine" class="w-full rounded-xl mt-2">
+    </div>
+
+  </div>
+</section>
+
+<!-- Resultados -->
+<section class="bg-black text-white py-20" data-aos="fade-up">
+  <div class="max-w-4xl mx-auto text-center">
+    <h3 class="text-2xl font-bold mb-8">Resultados</h3>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+      <div>
+        <p class="text-4xl font-bold">+20</p>
+        <p class="text-gray-400 mt-2">Projetos Entregues</p>
+      </div>
+      <div>
+        <p class="text-4xl font-bold">+10</p>
+        <p class="text-gray-400 mt-2">Identidades Visuais</p>
+      </div>
+      <div>
+        <p class="text-4xl font-bold">+5</p>
+        <p class="text-gray-400 mt-2">Sites Criados</p>ll
+      </div>
+      <div>
+        <p class="text-4xl font-bold">100%</p>
+        <p class="text-gray-400 mt-2">Clientes Satisfeitos</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Depoimentos -->
+<section class="bg-gray-900 text-white py-20" data-aos="fade-up">
+  <div class="max-w-3xl mx-auto text-center">
+    <h3 class="text-2xl font-bold mb-8">O que dizem meus clientes</h3>
+    <div class="space-y-10">
+      <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+        <p class="italic text-gray-300">"Superou todas as minhas expectativas! A logo ficou incrível e aumentou muito o valor da nossa marca."</p>
+        <p class="mt-4 font-semibold text-gray-100">— Maria Silva, Café Lumine</p>
+      </div>
+      <div class="bg-gray-800 p-6 rounded-lg shadow-lg">
+        <p class="italic text-gray-300">"O site da nossa academia ficou exatamente como imaginávamos: forte e impactante!"</p>
+        <p class="mt-4 font-semibold text-gray-100">— Lucas Ferreira, FitZone</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contato -->
+<section id="contato" class="max-w-3xl mx-auto px-6 py-20" data-aos="fade-up">
+  <h3 class="text-2xl font-bold mb-6">Contato</h3>
+  <p class="mb-4 text-gray-300">Entre em contato pelo Instagram para orçamentos ou parcerias:</p>
+  <a href="https://instagram.com/jean.visualstudio" target="_blank" class="bg-white text-black px-6 py-3 rounded-full font-semibold hover:bg-gray-200 transition">@jean.visualstudio</a>
+</section>
+
+<!-- Footer -->
+<footer class="text-center py-8 border-t border-white/10 text-sm text-gray-500">
+  Jean Studio © 2025 — Todos os direitos reservados
+</footer>
+
+<!-- AOS Animation -->
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>
